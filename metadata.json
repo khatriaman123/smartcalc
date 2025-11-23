@@ -1,0 +1,5 @@
+{
+  "name": "SmartCalc Canvas",
+  "description": "A powerful, offline-capable handwriting calculator using AI to solve math expressions drawn on a canvas.",
+  "requestFramePermissions": []
+}
